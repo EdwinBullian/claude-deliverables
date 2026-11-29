@@ -1,64 +1,28 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>html,body{width:100%;height:290px;margin:0;background:#191919;color:rgba(255,255,255,.55);
+font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.t{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:rgba(255,255,255,.35)}
+.m{font-size:22px;font-weight:700;color:rgba(255,255,255,.7)}.s{font-size:12px}</style></head><body>
+<div class="t">Macro trend</div><div class="m">No data</div><div class="s">Waiting for the first export</div>
+
+<button id="rlbtn" title="Reload latest published data" aria-label="Reload">&#8635;</button>
 <style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{width:100%;height:380px;overflow:hidden;background:#191919;
-    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Inter',sans-serif}
-  body{display:flex;flex-direction:column;padding:12px 18px 8px}
-  .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
-  .title{font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:rgba(255,255,255,.35)}
-  .header-right{display:flex;align-items:center;gap:10px}
-  .score-badge{font-size:9px;font-weight:700;color:#6bda87;letter-spacing:.3px}
-  .legend{display:flex;gap:10px}
-  .leg{display:flex;align-items:center;gap:4px;font-size:9px;color:rgba(255,255,255,.38)}
-  .leg-dot{width:8px;height:8px;border-radius:2px}
-  .chart-wrap{flex:1;position:relative;min-height:0}
-  .footer{font-size:8.5px;color:rgba(107,218,135,.42);margin-top:3px;padding-top:3px;border-top:1px solid rgba(255,255,255,.06)}
-</style></head><body>
-<div class="header">
-  <span class="title">W48 Macros — 2026-11-23 to 2026-11-29</span>
-  <div class="header-right">
-    <span class="score-badge">Macro Score 0%</span>
-    <div class="legend">
-      <div class="leg"><div class="leg-dot" style="background:#6bda87"></div>Protein</div>
-      <div class="leg"><div class="leg-dot" style="background:#5aaed4"></div>Carbs</div>
-      <div class="leg"><div class="leg-dot" style="background:#e8943a"></div>Fat</div>
-    </div>
-  </div>
-</div>
-<div class="chart-wrap"><canvas id="chart"></canvas></div>
-<div class="footer">Target: 2,500 kcal &nbsp;·&nbsp; 200g protein</div>
+  body{position:relative}
+  #rlbtn{position:absolute;top:9px;right:11px;z-index:20;width:21px;height:21px;
+    padding:0;border:0;border-radius:50%;cursor:pointer;font-size:12px;line-height:21px;
+    background:rgba(255,255,255,.06);color:rgba(255,255,255,.38);
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    transition:background .15s,color .15s}
+  #rlbtn:hover{background:rgba(255,255,255,.15);color:rgba(255,255,255,.85)}
+  #rlbtn.spin{animation:rlspin .7s linear infinite}
+  @keyframes rlspin{to{transform:rotate(360deg)}}
+</style>
 <script>
-Chart.defaults.color='rgba(255,255,255,.38)';Chart.defaults.borderColor='rgba(255,255,255,.05)';
-const labels=["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];const dates=["Nov 23", "Nov 24", "Nov 25", "Nov 26", "Nov 27", "Nov 28", "Nov 29"];
-const protG=[0, 0, 0, 0, 0, 0, 0];const carbG=[0, 0, 0, 0, 0, 0, 0];const fatG=[0, 0, 0, 0, 0, 0, 0];
-const hasData=[false, false, false, false, false, false, false];
-const protCal=protG.map(g=>g*4),carbCal=carbG.map(g=>g*4),fatCal=fatG.map(g=>Math.round(g*9));
-const pa=i=>hasData[i]?'rgba(107,218,135,.88)':'rgba(255,255,255,.04)';
-const ca=i=>hasData[i]?'rgba(90,174,212,.82)':'transparent';
-const fa=i=>hasData[i]?'rgba(232,148,58,.82)':'transparent';
-const targetPlugin={id:'target',afterDraw(chart){
-  const{ctx,chartArea,scales}=chart;if(!chartArea)return;
-  const y=scales.y.getPixelForValue(2500);
-  ctx.save();ctx.setLineDash([4,4]);ctx.strokeStyle='rgba(255,255,255,.18)';ctx.lineWidth=1;
-  ctx.beginPath();ctx.moveTo(chartArea.left,y);ctx.lineTo(chartArea.right,y);ctx.stroke();
-  ctx.fillStyle='rgba(255,255,255,.25)';ctx.font='8px Inter,system-ui,sans-serif';
-  ctx.fillText('2k target',chartArea.right-55,y-3);ctx.restore();
-}};
-new Chart(document.getElementById('chart').getContext('2d'),{
-  type:'bar',plugins:[targetPlugin],
-  data:{labels,datasets:[
-    {label:'Protein',data:protCal,backgroundColor:protCal.map((_,i)=>pa(i)),stack:'m',borderRadius:0,borderSkipped:false},
-    {label:'Carbs',data:carbCal,backgroundColor:carbCal.map((_,i)=>ca(i)),stack:'m',borderRadius:0,borderSkipped:false},
-    {label:'Fat',data:fatCal,backgroundColor:fatCal.map((_,i)=>fa(i)),stack:'m',borderRadius:[3,3,0,0],borderSkipped:false}
-  ]},
-  options:{responsive:true,maintainAspectRatio:false,animation:false,
-    plugins:{legend:{display:false},tooltip:{backgroundColor:'#1e1e1e',titleColor:'#f0f0f0',bodyColor:'rgba(255,255,255,.65)',borderColor:'rgba(255,255,255,.1)',borderWidth:1,mode:'index',intersect:false,
-      callbacks:{title:ctx=>dates[ctx[0].dataIndex],
-        label:ctx=>{if(!hasData[ctx.dataIndex])return null;const g=[protG,carbG,fatG][ctx.datasetIndex][ctx.dataIndex];const name=['Protein','Carbs','Fat'][ctx.datasetIndex];return' '+name+': '+g+'g  ('+ctx.raw+' cal)'},
-        afterBody:ctx=>{const i=ctx[0].dataIndex;if(!hasData[i])return[' No log'];return[' Total: ~'+(protCal[i]+carbCal[i]+fatCal[i])+' kcal']}}}},
-    scales:{x:{stacked:true,ticks:{font:{size:10.5},color:'rgba(255,255,255,.4)',maxRotation:0},grid:{display:false},border:{display:false}},
-      y:{stacked:true,min:0,max:3000,ticks:{font:{size:9},stepSize:500,color:'rgba(255,255,255,.3)',callback:v=>v===0?'':Math.round(v/1000*10)/10+'k'},grid:{color:'rgba(255,255,255,.05)'},border:{display:false}}}}
+document.getElementById('rlbtn').addEventListener('click', function () {
+  this.classList.add('spin');
+  location.replace(location.pathname + '?t=' + Date.now());
 });
-</script></body></html>
+</script>
+</body></html>
