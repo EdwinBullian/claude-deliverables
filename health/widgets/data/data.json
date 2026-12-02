@@ -1,7 +1,7 @@
 {
   "sleep": {},
   "activity": {
-    "date_label": "Nov 27 — Today",
+    "date_label": "Dec 01 — Today",
     "today": {
       "rhr": null,
       "steps": null,
@@ -10,28 +10,28 @@
     },
     "week": {
       "labels": [
+        "Wed",
+        "Thu",
+        "Fri",
         "Sat",
         "Sun",
         "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri"
+        "Tue"
       ],
       "steps": [
-        22926,
-        10869,
-        11151,
-        12497,
-        3712,
+        9811,
+        12236,
+        null,
+        null,
+        null,
         null,
         null
       ],
       "rhr": [
-        68,
-        58,
-        53,
         52,
+        54,
+        null,
+        null,
         null,
         null,
         null
@@ -52,22 +52,22 @@
       "Sat"
     ],
     "date_labels": [
-      "Sat 11/21",
-      "Sun 11/22",
-      "Mon 11/23",
-      "Tue 11/24",
       "Wed 11/25",
       "Thu 11/26",
-      "Fri 11/27"
+      "Fri 11/27",
+      "Sat 11/28",
+      "Sun 11/29",
+      "Mon 11/30",
+      "Tue 12/1"
     ],
     "lift_min": [
       0,
       0,
       0,
       0,
-      0,
-      0,
-      0
+      85,
+      75,
+      75
     ],
     "lift_cal": [
       0,
@@ -83,9 +83,9 @@
       "",
       "",
       "",
-      "",
-      "",
-      ""
+      "Upper",
+      "Upper",
+      "Lower"
     ],
     "bball_min": [
       0,
@@ -307,8 +307,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-01T13:00:08-08:00",
-    "last_updated_label": "Dec 1, 1:00 PM PST",
+    "last_updated_iso": "2026-12-01T16:00:07-08:00",
+    "last_updated_label": "Dec 1, 4:00 PM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -319,22 +319,22 @@
       "micros_week",
       "hydration"
     ],
-    "last_body_data_iso": "2026-12-01T13:00:08-08:00",
+    "last_body_data_iso": "2026-12-01T16:00:07-08:00",
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
-        "ok": false,
-        "last_ok_iso": "2026-11-27T10:00:07-08:00",
-        "error": "apple health export unavailable: newest export in C:\\Users\\edwin\\iCloudDrive\\iCloud~com~ifunography~HealthExport\\Daily is 146h old (stale)"
+        "ok": true,
+        "last_ok_iso": "2026-12-01T16:00:08-08:00",
+        "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-01T13:00:10-08:00",
+        "last_ok_iso": "2026-12-01T16:00:09-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-01T13:00:09-08:00",
+        "last_ok_iso": "2026-12-01T16:00:07-08:00",
         "error": null
       }
     },
