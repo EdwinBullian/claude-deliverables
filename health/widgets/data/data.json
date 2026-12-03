@@ -1,7 +1,7 @@
 {
   "sleep": {},
   "activity": {
-    "date_label": "Dec 02 — Today",
+    "date_label": "Dec 03 — Today",
     "today": {
       "rhr": null,
       "steps": null,
@@ -10,16 +10,16 @@
     },
     "week": {
       "labels": [
-        "Thu",
         "Fri",
         "Sat",
         "Sun",
         "Mon",
         "Tue",
-        "Wed"
+        "Wed",
+        "Thu"
       ],
       "steps": [
-        12236,
+        null,
         null,
         null,
         null,
@@ -28,7 +28,7 @@
         null
       ],
       "rhr": [
-        54,
+        null,
         null,
         null,
         null,
@@ -52,22 +52,22 @@
       "Sat"
     ],
     "date_labels": [
-      "Thu 11/26",
       "Fri 11/27",
       "Sat 11/28",
       "Sun 11/29",
       "Mon 11/30",
       "Tue 12/1",
-      "Wed 12/2"
+      "Wed 12/2",
+      "Thu 12/3"
     ],
     "lift_min": [
-      0,
       0,
       0,
       85,
       75,
       75,
-      0
+      0,
+      75
     ],
     "lift_cal": [
       0,
@@ -81,11 +81,11 @@
     "lift_type": [
       "",
       "",
-      "",
       "Upper",
       "Upper",
       "Lower",
-      ""
+      "",
+      "Upper"
     ],
     "bball_min": [
       0,
@@ -126,7 +126,7 @@
     "top_lifts": []
   },
   "energy": {
-    "date_label": "Dec 2",
+    "date_label": "Dec 3",
     "curve_24h": [
       5,
       5,
@@ -156,25 +156,25 @@
     "footer": "Wake — · No workout · Natural curve"
   },
   "macros_week": {
-    "week_label": "Macros — Nov 26–2",
+    "week_label": "Macros — Nov 27–3",
     "macro_score_pct": 0,
     "labels": [
-      "Thu",
       "Fri",
       "Sat",
       "Sun",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Thu"
     ],
     "dates": [
-      "Nov 26",
       "Nov 27",
       "Nov 28",
       "Nov 29",
       "Nov 30",
       "Dec 1",
-      "Dec 2"
+      "Dec 2",
+      "Dec 3"
     ],
     "protein_g": [
       0,
@@ -279,19 +279,19 @@
     "footer": "0 of 7 days logged · RDI for adult males · ↓ = upper limit"
   },
   "hydration": {
-    "date_label": "Dec 2 — Today",
+    "date_label": "Dec 3 — Today",
     "today_oz": 0.0,
     "target_oz": 130,
     "pct": 0,
     "week": {
       "labels": [
-        "Thu",
         "Fri",
         "Sat",
         "Sun",
         "Mon",
         "Tue",
-        "Wed"
+        "Wed",
+        "Thu"
       ],
       "oz": [
         0,
@@ -307,8 +307,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-02T19:00:09-08:00",
-    "last_updated_label": "Dec 2, 7:00 PM PST",
+    "last_updated_iso": "2026-12-03T04:00:09-08:00",
+    "last_updated_label": "Dec 3, 4:00 AM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -324,17 +324,17 @@
     "sources": {
       "apple_health": {
         "ok": true,
-        "last_ok_iso": "2026-12-02T19:00:11-08:00",
+        "last_ok_iso": "2026-12-03T04:00:11-08:00",
         "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-02T19:00:11-08:00",
+        "last_ok_iso": "2026-12-03T04:00:12-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-02T19:00:10-08:00",
+        "last_ok_iso": "2026-12-03T04:00:10-08:00",
         "error": null
       }
     },
