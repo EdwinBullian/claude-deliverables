@@ -307,8 +307,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-03T04:00:09-08:00",
-    "last_updated_label": "Dec 3, 4:00 AM PST",
+    "last_updated_iso": "2026-12-03T07:00:12-08:00",
+    "last_updated_label": "Dec 3, 7:00 AM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -324,17 +324,17 @@
     "sources": {
       "apple_health": {
         "ok": true,
-        "last_ok_iso": "2026-12-03T04:00:11-08:00",
+        "last_ok_iso": "2026-12-03T07:00:14-08:00",
         "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-03T04:00:12-08:00",
+        "last_ok_iso": "2026-12-03T07:00:14-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-03T04:00:10-08:00",
+        "last_ok_iso": "2026-12-03T07:00:13-08:00",
         "error": null
       }
     },
