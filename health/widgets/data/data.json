@@ -307,8 +307,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-03T13:00:11-08:00",
-    "last_updated_label": "Dec 3, 1:00 PM PST",
+    "last_updated_iso": "2026-12-03T16:00:05-08:00",
+    "last_updated_label": "Dec 3, 4:00 PM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -323,18 +323,18 @@
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
-        "ok": true,
+        "ok": false,
         "last_ok_iso": "2026-12-03T13:00:13-08:00",
-        "error": null
+        "error": "apple health export unavailable: newest export in C:\\Users\\edwin\\iCloudDrive\\iCloud~com~ifunography~HealthExport\\Daily is 49h old (stale)"
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-03T13:00:13-08:00",
+        "last_ok_iso": "2026-12-03T16:00:07-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-03T13:00:12-08:00",
+        "last_ok_iso": "2026-12-03T16:00:06-08:00",
         "error": null
       }
     },
