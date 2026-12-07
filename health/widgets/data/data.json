@@ -1,7 +1,7 @@
 {
   "sleep": {},
   "activity": {
-    "date_label": "Dec 03 — Today",
+    "date_label": "Dec 07 — Today",
     "today": {
       "rhr": null,
       "steps": null,
@@ -10,13 +10,13 @@
     },
     "week": {
       "labels": [
+        "Tue",
+        "Wed",
+        "Thu",
         "Fri",
         "Sat",
         "Sun",
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu"
+        "Mon"
       ],
       "steps": [
         null,
@@ -52,20 +52,20 @@
       "Sat"
     ],
     "date_labels": [
-      "Fri 11/27",
-      "Sat 11/28",
-      "Sun 11/29",
-      "Mon 11/30",
       "Tue 12/1",
       "Wed 12/2",
-      "Thu 12/3"
+      "Thu 12/3",
+      "Fri 12/4",
+      "Sat 12/5",
+      "Sun 12/6",
+      "Mon 12/7"
     ],
     "lift_min": [
+      75,
       0,
-      0,
-      85,
       75,
       75,
+      0,
       0,
       75
     ],
@@ -79,11 +79,11 @@
       0
     ],
     "lift_type": [
+      "Lower",
       "",
-      "",
-      "Upper",
       "Upper",
       "Lower",
+      "",
       "",
       "Upper"
     ],
@@ -307,8 +307,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-07T04:00:05-08:00",
-    "last_updated_label": "Dec 7, 4:00 AM PST",
+    "last_updated_iso": "2026-12-07T07:00:07-08:00",
+    "last_updated_label": "Dec 7, 7:00 AM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -323,18 +323,18 @@
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
-        "ok": false,
-        "last_ok_iso": "2026-12-03T13:00:13-08:00",
-        "error": "apple health export unavailable: newest export in C:\\Users\\edwin\\iCloudDrive\\iCloud~com~ifunography~HealthExport\\Daily is 133h old (stale)"
+        "ok": true,
+        "last_ok_iso": "2026-12-07T07:00:08-08:00",
+        "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-07T04:00:08-08:00",
+        "last_ok_iso": "2026-12-07T07:00:09-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-07T04:00:07-08:00",
+        "last_ok_iso": "2026-12-07T07:00:08-08:00",
         "error": null
       }
     },
