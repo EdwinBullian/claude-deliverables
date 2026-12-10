@@ -1,52 +1,52 @@
 {
   "sleep": {
-    "date_label": "Dec 09 — Last Night",
-    "score": 97,
-    "total_minutes": 458,
-    "total_label": "7 h 38 m",
-    "deep_minutes": 46,
-    "light_minutes": 254,
-    "rem_minutes": 158,
-    "awake_minutes": 8,
-    "bedtime_label": "1:45 AM",
-    "wake_label": "9:33 AM",
+    "date_label": "Dec 10 — Last Night",
+    "score": 94,
+    "total_minutes": 446,
+    "total_label": "7 h 26 m",
+    "deep_minutes": 62,
+    "light_minutes": 274,
+    "rem_minutes": 110,
+    "awake_minutes": 35,
+    "bedtime_label": "1:15 AM",
+    "wake_label": "9:32 AM",
     "resting_hr": 55,
     "awakenings": null
   },
   "activity": {
-    "date_label": "Dec 09 — Today",
+    "date_label": "Dec 10 — Today",
     "today": {
       "rhr": 55,
-      "steps": 7543,
+      "steps": 4916,
       "avg_hr": 70,
-      "sleep_score": 97
+      "sleep_score": 94
     },
     "week": {
       "labels": [
-        "Thu",
         "Fri",
         "Sat",
         "Sun",
         "Mon",
         "Tue",
-        "Wed"
+        "Wed",
+        "Thu"
       ],
       "steps": [
-        17912,
         21703,
         24943,
         15390,
         16410,
         13585,
-        7543
+        12972,
+        4916
       ],
       "rhr": [
-        null,
         55,
         57,
         55,
         54,
         56,
+        55,
         55
       ],
       "today_index": 6
@@ -65,22 +65,22 @@
       "Sat"
     ],
     "date_labels": [
-      "Thu 12/3",
       "Fri 12/4",
       "Sat 12/5",
       "Sun 12/6",
       "Mon 12/7",
       "Tue 12/8",
-      "Wed 12/9"
+      "Wed 12/9",
+      "Thu 12/10"
     ],
     "lift_min": [
       75,
-      75,
       0,
       0,
       75,
       75,
-      0
+      0,
+      75
     ],
     "lift_cal": [
       0,
@@ -92,13 +92,13 @@
       0
     ],
     "lift_type": [
-      "Upper",
       "Lower",
       "",
       "",
       "Upper",
       "Lower",
-      ""
+      "",
+      "Upper"
     ],
     "bball_min": [
       0,
@@ -139,7 +139,7 @@
     "top_lifts": []
   },
   "energy": {
-    "date_label": "Dec 9",
+    "date_label": "Dec 10",
     "curve_24h": [
       5,
       5,
@@ -166,28 +166,28 @@
       46,
       32
     ],
-    "footer": "Wake 9:33 AM · No workout · Natural curve"
+    "footer": "Wake 9:32 AM · No workout · Natural curve"
   },
   "macros_week": {
-    "week_label": "Macros — Dec 3–9",
+    "week_label": "Macros — Dec 4–10",
     "macro_score_pct": 0,
     "labels": [
-      "Thu",
       "Fri",
       "Sat",
       "Sun",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Thu"
     ],
     "dates": [
-      "Dec 3",
       "Dec 4",
       "Dec 5",
       "Dec 6",
       "Dec 7",
       "Dec 8",
-      "Dec 9"
+      "Dec 9",
+      "Dec 10"
     ],
     "protein_g": [
       0,
@@ -292,19 +292,19 @@
     "footer": "0 of 7 days logged · RDI for adult males · ↓ = upper limit"
   },
   "hydration": {
-    "date_label": "Dec 9 — Today",
+    "date_label": "Dec 10 — Today",
     "today_oz": 0.0,
     "target_oz": 130,
     "pct": 0,
     "week": {
       "labels": [
-        "Thu",
         "Fri",
         "Sat",
         "Sun",
         "Mon",
         "Tue",
-        "Wed"
+        "Wed",
+        "Thu"
       ],
       "oz": [
         0,
@@ -320,8 +320,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-09T19:00:05-08:00",
-    "last_updated_label": "Dec 9, 7:00 PM PST",
+    "last_updated_iso": "2026-12-10T13:00:06-08:00",
+    "last_updated_label": "Dec 10, 1:00 PM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -332,22 +332,22 @@
       "micros_week",
       "hydration"
     ],
-    "last_body_data_iso": "2026-12-09T19:00:05-08:00",
+    "last_body_data_iso": "2026-12-10T13:00:06-08:00",
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
         "ok": true,
-        "last_ok_iso": "2026-12-09T19:00:07-08:00",
+        "last_ok_iso": "2026-12-10T13:00:07-08:00",
         "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-09T19:00:07-08:00",
+        "last_ok_iso": "2026-12-10T13:00:08-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-09T19:00:06-08:00",
+        "last_ok_iso": "2026-12-10T13:00:06-08:00",
         "error": null
       }
     },
