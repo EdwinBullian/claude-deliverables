@@ -33,7 +33,7 @@
 Chart.defaults.color='rgba(255,255,255,.38)';Chart.defaults.borderColor='rgba(255,255,255,.05)';
 const labels=["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];const dates=["Dec 13", "Dec 14", "Dec 15", "Dec 16", "Dec 17", "Dec 18", "Dec 19"];
 const protG=[0, 0, 0, 0, 0, 0, 0];const carbG=[0, 0, 0, 0, 0, 0, 0];const fatG=[0, 0, 0, 0, 0, 0, 0];
-const hasData=[false, true, false, false, false, false, false];
+const hasData=[false, true, false, false, false, false, true];
 const protCal=protG.map(g=>g*4),carbCal=carbG.map(g=>g*4),fatCal=fatG.map(g=>Math.round(g*9));
 const pa=i=>hasData[i]?'rgba(107,218,135,.88)':'rgba(255,255,255,.04)';
 const ca=i=>hasData[i]?'rgba(90,174,212,.82)':'transparent';
