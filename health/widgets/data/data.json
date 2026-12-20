@@ -1,12 +1,25 @@
 {
-  "sleep": {},
+  "sleep": {
+    "date_label": "Dec 19 — Last Night",
+    "score": 100,
+    "total_minutes": 491,
+    "total_label": "8 h 11 m",
+    "deep_minutes": 85,
+    "light_minutes": 257,
+    "rem_minutes": 149,
+    "awake_minutes": 5,
+    "bedtime_label": "10:51 PM",
+    "wake_label": "7:30 AM",
+    "resting_hr": 56,
+    "awakenings": null
+  },
   "activity": {
     "date_label": "Dec 19 — Today",
     "today": {
-      "rhr": null,
-      "steps": 662,
-      "avg_hr": 63,
-      "sleep_score": null
+      "rhr": 56,
+      "steps": 1807,
+      "avg_hr": 69,
+      "sleep_score": 100
     },
     "week": {
       "labels": [
@@ -24,8 +37,8 @@
         11026,
         7960,
         22138,
-        8086,
-        662
+        11570,
+        1807
       ],
       "rhr": [
         54,
@@ -34,7 +47,7 @@
         null,
         52,
         null,
-        null
+        56
       ],
       "today_index": 6
     },
@@ -153,7 +166,7 @@
       46,
       32
     ],
-    "footer": "Wake — · No workout · Natural curve"
+    "footer": "Wake 7:30 AM · No workout · Natural curve"
   },
   "macros_week": {
     "week_label": "Macros — Dec 13–19",
@@ -307,8 +320,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-19T16:00:15-08:00",
-    "last_updated_label": "Dec 19, 4:00 PM PST",
+    "last_updated_iso": "2026-12-19T19:00:11-08:00",
+    "last_updated_label": "Dec 19, 7:00 PM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -319,22 +332,22 @@
       "micros_week",
       "hydration"
     ],
-    "last_body_data_iso": "2026-12-19T16:00:15-08:00",
+    "last_body_data_iso": "2026-12-19T19:00:11-08:00",
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
         "ok": true,
-        "last_ok_iso": "2026-12-19T16:00:17-08:00",
+        "last_ok_iso": "2026-12-19T19:00:12-08:00",
         "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-19T16:00:18-08:00",
+        "last_ok_iso": "2026-12-19T19:00:14-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-19T16:00:16-08:00",
+        "last_ok_iso": "2026-12-19T19:00:11-08:00",
         "error": null
       }
     },
