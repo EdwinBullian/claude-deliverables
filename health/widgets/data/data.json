@@ -3,9 +3,9 @@
   "activity": {
     "date_label": "Dec 21 — Today",
     "today": {
-      "rhr": null,
-      "steps": null,
-      "avg_hr": null,
+      "rhr": 55,
+      "steps": 272,
+      "avg_hr": 60,
       "sleep_score": null
     },
     "week": {
@@ -24,8 +24,8 @@
         22138,
         11570,
         3462,
-        2809,
-        null
+        4577,
+        272
       ],
       "rhr": [
         52,
@@ -34,7 +34,7 @@
         null,
         56,
         53,
-        null
+        55
       ],
       "today_index": 6
     },
@@ -307,8 +307,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-21T07:00:06-08:00",
-    "last_updated_label": "Dec 21, 7:00 AM PST",
+    "last_updated_iso": "2026-12-21T10:00:07-08:00",
+    "last_updated_label": "Dec 21, 10:00 AM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -319,22 +319,22 @@
       "micros_week",
       "hydration"
     ],
-    "last_body_data_iso": "2026-12-21T07:00:06-08:00",
+    "last_body_data_iso": "2026-12-21T10:00:07-08:00",
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
         "ok": true,
-        "last_ok_iso": "2026-12-21T07:00:08-08:00",
+        "last_ok_iso": "2026-12-21T10:00:10-08:00",
         "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-21T07:00:08-08:00",
+        "last_ok_iso": "2026-12-21T10:00:10-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-21T07:00:06-08:00",
+        "last_ok_iso": "2026-12-21T10:00:08-08:00",
         "error": null
       }
     },
