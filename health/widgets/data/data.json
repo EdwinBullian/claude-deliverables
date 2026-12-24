@@ -1,6 +1,6 @@
 {
   "sleep": {
-    "date_label": "Dec 23 — Last Night",
+    "date_label": "Dec 23 — Last Synced",
     "score": 95,
     "total_minutes": 448,
     "total_label": "7 h 28 m",
@@ -10,44 +10,44 @@
     "awake_minutes": 41,
     "bedtime_label": "11:47 PM",
     "wake_label": "8:21 AM",
-    "resting_hr": 55,
+    "resting_hr": null,
     "awakenings": null
   },
   "activity": {
-    "date_label": "Dec 23 — Today",
+    "date_label": "Dec 24 — Today",
     "today": {
-      "rhr": 55,
-      "steps": 4698,
-      "avg_hr": 67,
+      "rhr": null,
+      "steps": null,
+      "avg_hr": null,
       "sleep_score": 95
     },
     "week": {
       "labels": [
-        "Thu",
         "Fri",
         "Sat",
         "Sun",
         "Mon",
         "Tue",
-        "Wed"
+        "Wed",
+        "Thu"
       ],
       "steps": [
-        22138,
         11570,
         3462,
         4577,
         3563,
         4268,
-        4698
+        4990,
+        null
       ],
       "rhr": [
-        52,
         null,
         56,
         53,
         56,
         59,
-        55
+        55,
+        null
       ],
       "today_index": 6
     },
@@ -65,22 +65,22 @@
       "Sat"
     ],
     "date_labels": [
-      "Thu 12/17",
       "Fri 12/18",
       "Sat 12/19",
       "Sun 12/20",
       "Mon 12/21",
       "Tue 12/22",
-      "Wed 12/23"
+      "Wed 12/23",
+      "Thu 12/24"
     ],
     "lift_min": [
       75,
-      75,
       0,
       0,
       75,
       75,
-      0
+      0,
+      75
     ],
     "lift_cal": [
       0,
@@ -92,13 +92,13 @@
       0
     ],
     "lift_type": [
-      "Upper",
       "Lower",
       "",
       "",
       "Upper",
       "Lower",
-      ""
+      "",
+      "Upper"
     ],
     "bball_min": [
       0,
@@ -139,7 +139,7 @@
     "top_lifts": []
   },
   "energy": {
-    "date_label": "Dec 23",
+    "date_label": "Dec 24",
     "curve_24h": [
       5,
       5,
@@ -169,25 +169,25 @@
     "footer": "Wake 8:21 AM · No workout · Natural curve"
   },
   "macros_week": {
-    "week_label": "Macros — Dec 17–23",
+    "week_label": "Macros — Dec 18–24",
     "macro_score_pct": 0,
     "labels": [
-      "Thu",
       "Fri",
       "Sat",
       "Sun",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Thu"
     ],
     "dates": [
-      "Dec 17",
       "Dec 18",
       "Dec 19",
       "Dec 20",
       "Dec 21",
       "Dec 22",
-      "Dec 23"
+      "Dec 23",
+      "Dec 24"
     ],
     "protein_g": [
       0,
@@ -292,19 +292,19 @@
     "footer": "0 of 7 days logged · RDI for adult males · ↓ = upper limit"
   },
   "hydration": {
-    "date_label": "Dec 23 — Today",
+    "date_label": "Dec 24 — Today",
     "today_oz": 0.0,
     "target_oz": 130,
     "pct": 0,
     "week": {
       "labels": [
-        "Thu",
         "Fri",
         "Sat",
         "Sun",
         "Mon",
         "Tue",
-        "Wed"
+        "Wed",
+        "Thu"
       ],
       "oz": [
         0,
@@ -320,8 +320,8 @@
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2026-12-23T19:00:07-08:00",
-    "last_updated_label": "Dec 23, 7:00 PM PST",
+    "last_updated_iso": "2026-12-24T04:00:06-08:00",
+    "last_updated_label": "Dec 24, 4:00 AM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -332,22 +332,22 @@
       "micros_week",
       "hydration"
     ],
-    "last_body_data_iso": "2026-12-23T19:00:07-08:00",
+    "last_body_data_iso": "2026-12-24T04:00:06-08:00",
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
         "ok": true,
-        "last_ok_iso": "2026-12-23T19:00:09-08:00",
+        "last_ok_iso": "2026-12-24T04:00:08-08:00",
         "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2026-12-23T19:00:09-08:00",
+        "last_ok_iso": "2026-12-24T04:00:09-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2026-12-23T19:00:08-08:00",
+        "last_ok_iso": "2026-12-24T04:00:07-08:00",
         "error": null
       }
     },
