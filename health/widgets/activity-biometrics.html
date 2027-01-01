@@ -33,17 +33,17 @@
 <div class="stats-heading">Today</div>
 <div class="today-row">
   <div class="stat"><span class="val orange">55</span><span class="lbl">RHR bpm</span></div>
-  <div class="stat"><span class="val orange">1,111</span><span class="lbl">Steps</span></div>
-  <div class="stat"><span class="val orange">65</span><span class="lbl">Avg HR</span></div>
+  <div class="stat"><span class="val orange">0</span><span class="lbl">Steps</span></div>
+  <div class="stat"><span class="val orange">0</span><span class="lbl">Avg HR</span></div>
   <div class="stat"><span class="val">92</span><span class="lbl">Sleep score</span></div>
 </div>
 <div class="divider"></div>
 <div class="week-grid" id="grid"></div>
 
 <script>
-const days=["Fri", "Sat", "Sun", "Mon", "Tue", "Wed", "Thu"];
-const steps=[2701, 3686, 3552, 3815, 4829, 3029, 1111];
-const rhr=[54, 52, 54, 55, 55, 55, null];
+const days=["Sat", "Sun", "Mon", "Tue", "Wed", "Thu", "Fri"];
+const steps=[3686, 3552, 3815, 4829, 3029, 1255, null];
+const rhr=[52, 54, 55, 55, 55, null, null];
 // filter(Boolean) over an all-null week yields Math.max() === -Infinity, which
 // makes every height NaN and the grid render empty with no hint why.
 const vals=steps.filter(v=>typeof v==='number'&&v>0);
