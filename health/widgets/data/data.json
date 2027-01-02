@@ -1,12 +1,25 @@
 {
-  "sleep": {},
+  "sleep": {
+    "date_label": "Jan 01 — Last Night",
+    "score": 100,
+    "total_minutes": 478,
+    "total_label": "7 h 58 m",
+    "deep_minutes": 77,
+    "light_minutes": 255,
+    "rem_minutes": 146,
+    "awake_minutes": 4,
+    "bedtime_label": "12:56 AM",
+    "wake_label": "9:14 AM",
+    "resting_hr": 55,
+    "awakenings": null
+  },
   "activity": {
     "date_label": "Jan 01 — Today",
     "today": {
-      "rhr": 54,
-      "steps": 187,
-      "avg_hr": 59,
-      "sleep_score": null
+      "rhr": 55,
+      "steps": 5203,
+      "avg_hr": 69,
+      "sleep_score": 100
     },
     "week": {
       "labels": [
@@ -25,7 +38,7 @@
         4829,
         4065,
         2265,
-        187
+        5203
       ],
       "rhr": [
         52,
@@ -34,7 +47,7 @@
         55,
         55,
         null,
-        54
+        55
       ],
       "today_index": 6
     },
@@ -135,12 +148,12 @@
       5,
       5,
       5,
+      5,
+      5,
       28,
       18,
-      14,
-      20,
-      20,
-      20,
+      18,
+      18,
       65,
       72,
       78,
@@ -153,7 +166,7 @@
       46,
       32
     ],
-    "footer": "Wake — · No workout · Natural curve"
+    "footer": "Wake 9:14 AM · No workout · Natural curve"
   },
   "macros_week": {
     "week_label": "Macros — Dec 26–1",
@@ -179,110 +192,110 @@
     "protein_g": [
       0,
       0,
+      7,
       0,
       0,
       0,
-      0,
-      0
+      80
     ],
     "carbs_g": [
       0,
       0,
+      1,
       0,
       0,
       0,
-      0,
-      0
+      57
     ],
     "fat_g": [
       0,
       0,
+      8,
       0,
       0,
       0,
-      0,
-      0
+      37
     ],
     "has_data": [
       false,
       false,
+      true,
       false,
       false,
       false,
-      false,
-      false
+      true
     ],
     "target_kcal": 2500,
     "target_protein_g": 165,
-    "footer": "Target: 2,500 kcal · 165g protein · 0/7 days logged"
+    "footer": "Target: 2,500 kcal · 165g protein · 2/7 days logged"
   },
   "micros_week": {
     "week_label": "Nutrition — 7-Day Avg",
     "macro_score_pct": 0,
-    "days_logged": 0,
+    "days_logged": 2,
     "days_total": 7,
-    "avg_protein_g": 0,
-    "avg_carbs_g": 0,
-    "avg_fat_g": 0,
+    "avg_protein_g": 43,
+    "avg_carbs_g": 29,
+    "avg_fat_g": 22,
     "target_kcal": 2500,
     "target_protein_g": 165,
     "nutrients": [
       {
-        "pct": 0,
+        "pct": 15,
         "label": "Fiber",
-        "sub": "0g / 38g",
+        "sub": "6g / 38g",
         "upper_limit": false
       },
       {
-        "pct": 0,
+        "pct": 17,
         "label": "Calcium",
-        "sub": "0mg / 1.0g",
+        "sub": "171mg / 1.0g",
         "upper_limit": false
       },
       {
-        "pct": 0,
+        "pct": 17,
         "label": "Magnesium",
-        "sub": "0mg / 400mg",
+        "sub": "72mg / 400mg",
         "upper_limit": false
       },
       {
-        "pct": 0,
+        "pct": 24,
         "label": "Potassium",
-        "sub": "0mg / 4.7g",
+        "sub": "1.1g / 4.7g",
         "upper_limit": false
       },
       {
-        "pct": 0,
+        "pct": 16,
         "label": "Sodium",
-        "sub": "0mg / 2.3g",
+        "sub": "373mg / 2.3g",
         "upper_limit": true
       },
       {
-        "pct": 0,
+        "pct": 60,
         "label": "Iron",
-        "sub": "0mg / 8mg",
+        "sub": "5mg / 8mg",
         "upper_limit": false
       },
       {
-        "pct": 0,
+        "pct": 49,
         "label": "Vitamin A",
-        "sub": "0mcg / 900mcg",
+        "sub": "449mcg / 900mcg",
         "upper_limit": false
       },
       {
-        "pct": 0,
+        "pct": 10,
         "label": "Vitamin C",
-        "sub": "0mg / 90mg",
+        "sub": "10mg / 90mg",
         "upper_limit": false
       }
     ],
-    "footer": "0 of 7 days logged · RDI for adult males · ↓ = upper limit"
+    "footer": "2 of 7 days logged · RDI for adult males · ↓ = upper limit"
   },
   "hydration": {
     "date_label": "Jan 1 — Today",
-    "today_oz": 0.0,
+    "today_oz": 16.8,
     "target_oz": 130,
-    "pct": 0,
+    "pct": 13,
     "week": {
       "labels": [
         "Sat",
@@ -300,15 +313,15 @@
         0,
         0,
         0,
-        0
+        17
       ],
       "today_index": 6
     },
     "footer": "Goal 130 oz · total water (drinks + food) from Cronometer"
   },
   "_meta": {
-    "last_updated_iso": "2027-01-01T13:00:10-08:00",
-    "last_updated_label": "Jan 1, 1:00 PM PST",
+    "last_updated_iso": "2027-01-01T16:00:12-08:00",
+    "last_updated_label": "Jan 1, 4:00 PM PST",
     "refreshed_sections": [
       "sleep",
       "activity",
@@ -319,22 +332,22 @@
       "micros_week",
       "hydration"
     ],
-    "last_body_data_iso": "2027-01-01T13:00:10-08:00",
+    "last_body_data_iso": "2027-01-01T16:00:12-08:00",
     "refresh_endpoint": "",
     "sources": {
       "apple_health": {
         "ok": true,
-        "last_ok_iso": "2027-01-01T13:00:13-08:00",
+        "last_ok_iso": "2027-01-01T16:00:14-08:00",
         "error": null
       },
       "cronometer": {
         "ok": true,
-        "last_ok_iso": "2027-01-01T13:00:14-08:00",
+        "last_ok_iso": "2027-01-01T16:00:16-08:00",
         "error": null
       },
       "notion": {
         "ok": true,
-        "last_ok_iso": "2027-01-01T13:00:12-08:00",
+        "last_ok_iso": "2027-01-01T16:00:13-08:00",
         "error": null
       }
     },
